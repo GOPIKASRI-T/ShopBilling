@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShopBilling/ShopBilling.App.csproj" />
+  <Project Path="Shopping/ShopBilling.Core.csproj" />
+</Solution>
